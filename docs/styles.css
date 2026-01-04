@@ -1,0 +1,103 @@
+:root{
+  --bg:#0b0b0c;
+  --card:#141417;
+  --muted:#a9a9a9;
+  --accent:#d9c9a8;
+  --glass: rgba(255,255,255,0.03);
+  --maxw:900px;
+  --radius:10px;
+  font-family: "Vazirmatn", "Tahoma", sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background: linear-gradient(180deg,var(--bg), #0f0f11 60%);
+  color:#eee;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:24px;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.container{width:100%;max-width:var(--maxw)}
+.card{
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius:var(--radius);
+  padding:28px;
+  box-shadow: 0 6px 30px rgba(0,0,0,0.6);
+  border:1px solid rgba(255,255,255,0.03);
+}
+
+.memorial{
+  text-align:center;
+}
+
+.candle{position:absolute;left:24px;top:24px;opacity:0.9}
+.name{
+  margin:0;
+  font-size:32px;
+  letter-spacing:1px;
+  font-weight:700;
+  color:var(--accent);
+}
+.quote{
+  margin:12px auto 24px;
+  max-width:760px;
+  color:var(--muted);
+  font-size:18px;
+  line-height:1.6;
+}
+
+.media{display:flex;flex-direction:column;gap:18px;align-items:center}
+
+/* media item */
+.media-item{
+  width:100%;
+  max-width:820px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  align-items:center;
+  background:var(--glass);
+  padding:14px;
+  border-radius:8px;
+  border:1px solid rgba(255,255,255,0.02);
+}
+
+.media-item img, .media-item video{
+  width:100%;
+  height:auto;
+  border-radius:6px;
+  background:#000;
+}
+
+figcaption{
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* audio list */
+.audio-list{width:100%;max-width:820px;display:flex;flex-direction:column;gap:12px}
+.audio-item{
+  background:rgba(255,255,255,0.02);
+  padding:12px;
+  border-radius:8px;
+  border:1px solid rgba(255,255,255,0.02);
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  align-items:stretch;
+}
+.audio-item h3{margin:0;color:var(--accent);font-size:16px}
+.audio-item audio{width:100%}
+.download{align-self:flex-end;color:var(--muted);text-decoration:none;font-size:13px}
+
+.note{margin-top:18px;color:var(--muted);font-size:13px}
+@media (max-width:640px){
+  .name{font-size:24px}
+  .quote{font-size:16px}
+}
